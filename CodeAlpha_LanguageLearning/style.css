@@ -1,0 +1,40 @@
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(120deg, #36d1dc, #5b86e5);
+    text-align: center;
+    padding: 50px;
+}
+
+.container {
+    background: white;
+    max-width: 500px;
+    margin: auto;
+    padding: 30px;
+    border-radius: 15px;
+}
+
+.card {
+    background: #f3f3f3;
+    padding: 30px;
+    margin-top: 25px;
+    border-radius: 12px;
+}
+
+h2 {
+    color: #5b86e5;
+    font-size: 30px;
+}
+
+button {
+    background: #5b86e5;
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 8px;
+    margin: 10px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #304fa0;
+}
